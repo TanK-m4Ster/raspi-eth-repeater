@@ -14,4 +14,4 @@ intall the github repo
 3. sudo ./pi-router.sh
 4. sudo reboot
 
-## now you should have a simple sucure network repeater with you raspi should 👍
+## now you should have a simple secure network from your raspi repeater 👍
